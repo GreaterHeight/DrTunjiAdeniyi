@@ -935,3 +935,57 @@ h1,h2,h3,h4,p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   .home-hero-orbit { animation: none; }
 }
+
+
+/* Final cascade correction — ensure the signature hero truly collapses on mobile.
+   Kept last so these rules override the earlier desktop composition at narrow widths. */
+@media (max-width: 760px) {
+  .home-hero { min-height: 0; }
+  .home-hero .home-hero-inner {
+    min-height: 0;
+    grid-template-columns: minmax(0,1fr);
+    gap: 30px;
+    align-content: start;
+    padding-top: 72px;
+    padding-bottom: 0;
+  }
+  .home-hero-copy { max-width: 100%; padding-bottom: 0; }
+  .home-hero h1 { font-size: clamp(42px,10.5vw,60px); }
+  .home-hero-signature {
+    width: min(100%, 320px);
+    margin-top: 0;
+    padding: 18px 0 18px 20px;
+  }
+  .home-signature-overline { margin-bottom: 16px; }
+  .home-hero-signature > p { font-size: 36px; }
+  .home-hero-signature .home-signature-second { font-size: 27px; }
+  .home-signature-index { margin-top: 22px; }
+  .home-hero-foot {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    grid-column: 1;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    margin-top: 2px;
+    padding-block: 16px 20px;
+    font-size: 8px;
+    letter-spacing: .07em;
+  }
+  .home-hero-foot span:nth-child(2) { display: none; }
+  .home-hero-orbit { width: 95vw; right: -38%; top: 18%; }
+}
+@media (max-width: 380px) {
+  .home-hero .home-hero-inner { padding-top: 60px; }
+  .home-hero .hero-eyebrow { max-width: 290px; font-size: 8px; line-height: 1.6; }
+  .home-hero h1 { font-size: clamp(39px,10.8vw,46px); }
+  .home-hero .hero-lead { font-size: 15px; }
+  .home-hero .hero-actions { align-items: flex-start; gap: 18px; }
+  .home-hero .button { min-height: 48px; padding-inline: 16px; font-size: 12px; }
+  .home-hero-foot { font-size: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
