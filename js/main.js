@@ -2,9 +2,9 @@
   const toggle = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('#primary-navigation');
   const year = document.querySelector('#current-year');
-  const currentPath = window.location.pathname.replace(/\\/+$/, '') || '/';
+  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
   document.querySelectorAll('.primary-nav a').forEach((link) => {
-    const linkPath = new URL(link.href, window.location.href).pathname.replace(/\\/+$/, '') || '/';
+    const linkPath = new URL(link.href, window.location.href).pathname.replace(/\/+$/, '') || '/';
     if (linkPath === currentPath) link.setAttribute('aria-current', 'page');
   });
   if (year) year.textContent = String(new Date().getFullYear());
