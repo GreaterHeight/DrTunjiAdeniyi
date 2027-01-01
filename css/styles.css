@@ -240,7 +240,6 @@ h1,h2,h3,h4,p { margin-top: 0; }
 
 
 /* Multi-page experience — shared editorial page templates */
-.menu-toggle { display: none; }
 .page-hero { padding: clamp(88px,12vw,156px) 0 clamp(72px,9vw,112px); color: var(--white); background: var(--navy); }
 .page-hero .eyebrow { color: #9BC5E2; }
 .page-hero h1 { max-width: 940px; margin: 18px 0 24px; font: 500 clamp(44px,6vw,76px)/1.12 var(--serif); letter-spacing: -.04em; }
