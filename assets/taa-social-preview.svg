@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Tunji Adeniyi &amp; Associates</title>
+<desc id="desc">Strategic Insight. Sustainable Value. Multidisciplinary advisory and management consultancy.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#002C47"/><stop offset=".62" stop-color="#043E66"/><stop offset="1" stop-color="#002C47"/></linearGradient>
+  <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#FFFFFF" stroke-opacity=".075" stroke-width="1"/></pattern>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#006BB6" stop-opacity="0"/><stop offset="1" stop-color="#006BB6" stop-opacity=".32"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<path d="M710 0H1200V630H850C1015 450 980 180 710 0Z" fill="url(#wash)"/>
+<g fill="none" stroke="#FFFFFF" stroke-opacity=".14"><circle cx="940" cy="310" r="230"/><circle cx="940" cy="310" r="184"/><circle cx="940" cy="310" r="132"/><path d="M940 40V580M670 310H1190" stroke-opacity=".09"/></g>
+<path d="M88 105H158" stroke="#8E032D" stroke-width="5"/>
+<text x="88" y="145" fill="#C7D9E6" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">MULTIDISCIPLINARY ADVISORY &amp; MANAGEMENT</text>
+<text x="88" y="260" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="400" letter-spacing="-1.8">Tunji Adeniyi</text>
+<text x="88" y="338" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="400" letter-spacing="-1.8">&amp; Associates</text>
+<path d="M88 390H160" stroke="#8E032D" stroke-width="4"/>
+<text x="88" y="458" fill="#B8D7EC" font-family="Georgia, 'Times New Roman', serif" font-size="36">Strategic Insight.</text>
+<text x="88" y="506" fill="#B8D7EC" font-family="Georgia, 'Times New Roman', serif" font-size="36">Sustainable Value.</text>
+<text x="88" y="575" fill="#DCE5ED" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">TUNJIADENIYI.AFRICA</text>
+<rect x="1110" y="0" width="90" height="8" fill="#67010F"/>
+</svg>
