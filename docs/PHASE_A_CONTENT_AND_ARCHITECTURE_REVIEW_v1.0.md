@@ -4,7 +4,7 @@
 **Repository:** `GreaterHeight/DrTunjiAdeniyi`  
 **Working branch:** `website/next-phase-refinement`  
 **Baseline reviewed:** Homepage implementation v1.2  
-**Document version:** 1.0  
+**Document version:** 1.1  
 **Status:** Proposed Phase A working baseline — final public copy and launch configuration still require authorised sign-off
 
 ---
@@ -206,7 +206,7 @@ The older corrected brand-definition file contains an iCloud email and contact d
 
 ## 7. Recommended website sitemap
 
-The current one-page homepage is a prototype, not a complete information architecture. The following is the recommended launch sitemap.
+The current one-page homepage is a prototype, not a complete information architecture. The following is the updated launch sitemap, incorporating the client's acceptance of the Insight navigation item and editorial categories.
 
 | Page | Purpose | Content readiness |
 |---|---|---|
@@ -214,13 +214,29 @@ The current one-page homepage is a prototype, not a complete information archite
 | About the firm | Overview, vision, mission, values, purpose and business approach | Source material exists; editorial approval required |
 | Services | Twelve divisions, with clear separation from additional services | Division names confirmed; descriptions require validation |
 | Our people | Coordinating Consultant feature and five individual profiles | Source profiles exist; public biographies and image permissions require approval |
+| Insight | Articles, analysis and professional perspectives across the firm's accepted editorial categories | Navigation item and categories accepted; article inventory/editorial operations remain to be established |
 | Contact | Corporate email and approved contact channels | Email confirmed; phone/address publication needs final confirmation |
 | Privacy | Privacy information for any personal-data collection or processing | Legal text not supplied; prepare before adding data-collecting features |
 | Terms | Terms of website use, if required by the organisation | Legal text not supplied; confirm requirement and obtain approved text |
 
-### Insights / publications
+### Insight editorial structure
 
-Do not add an Insights page to the launch sitemap unless the firm has approved an editorial owner, content themes and a realistic publication plan. A dormant or placeholder insights page weakens credibility. It can be introduced later when there are approved articles, reports or publications to publish.
+The client has accepted **Insight** as a primary navigation item. The landing page may use the page heading **Insights** while the navigation label remains singular.
+
+The following six editorial categories are accepted:
+1. Banking and Financial Services
+2. Public Financial Management
+3. Agribusiness and Agriculture
+4. Economic Development
+5. Management and Governance
+6. Technology and Digital Transformation
+
+Recommended URL structure:
+- `/insights/` — editorial landing page and article listing.
+- `/insights/category/` — category browsing, using stable category slugs.
+- `/insights/article-title/` — individual article pages.
+
+The categories are approved as the taxonomy, not as a claim that published articles already exist in each category. Do not fabricate articles, authors, publication dates, statistics, case studies or expert quotations. Publish only approved, real content. Before launch, confirm the editorial owner, article approval workflow, author attribution, publication cadence and initial article inventory. If there are no approved articles at launch, the page should explain the platform's purpose without presenting fabricated cards or empty category claims.
 
 ### Individual consultant URLs
 
@@ -252,7 +268,7 @@ Create individual service pages only for divisions with sufficient approved cont
 | A-05 | Approve public consultant bios, titles and photos | Five official consultants; Dr Adeniyi prominent; individual profiles subject to review | Pending individual publication approval |
 | A-06 | Confirm public display of phone, WhatsApp and office address | Email remains primary CTA; display other details only after confirmation | Pending |
 | A-07 | Verify LinkedIn URL and page type | Publish only after confirming it is the intended official public profile | Pending verification |
-| A-08 | Approve sitemap | Use the launch sitemap in Section 7; defer Insights until there is an editorial plan | Awaiting approval |
+| A-08 | Approve sitemap and Insight structure | Insight navigation item and six editorial categories accepted; remaining sitemap structure is the working baseline pending any further approval | Partially approved |
 | A-09 | Confirm Noto Serif + Inter as website typography | Retain only if the website-specific brand-system handoff is the later approved decision; obtain font files | Pending source/asset check |
 | A-10 | Confirm canonical host and Pages configuration | Resolve apex vs www using actual GitHub Pages settings and DNS | Pending technical verification |
 
@@ -264,7 +280,7 @@ Phase A can be closed when:
 - additional services are either confirmed for a separate section or explicitly deferred;
 - the five consultant profile publication permissions and biographies are resolved;
 - contact details intended for public display are confirmed;
-- the sitemap is approved;
+- the remaining sitemap structure is approved;
 - the typography decision and required font assets are confirmed; and
 - the canonical hostname / GitHub Pages configuration is verified.
 
@@ -272,4 +288,4 @@ Only then should Phase B proceed to full information-architecture and page imple
 
 ---
 
-**Control note:** This is a proposed content and architecture baseline. It is not a record of final organisational sign-off. No DNS, production deployment, legal statement, third-party integration or personal-profile publication is authorised by this document alone.
+**Control note:** This is a controlled content and architecture baseline incorporating the client's explicit acceptance of Insight and its six editorial categories. Other items remain subject to their stated approval controls. It is not a record of final organisational sign-off. No DNS, production deployment, legal statement, third-party integration or personal-profile publication is authorised by this document alone.
