@@ -5,7 +5,7 @@ A static, GitHub Pages-compatible multi-page website foundation built with HTML5
 ## Files
 - `index.html` — homepage and entry point
 - `about/index.html` — firm overview, vision, mission, values and approach
-- `services/index.html` — directory of twelve formal business divisions
+- `services/index.html` — directory of twelve formal service areas
 - `our-people/index.html` — five key consultant introductions
 - `insights/index.html` — editorial landing page and six accepted categories
 - `contact/index.html` — corporate email contact page
