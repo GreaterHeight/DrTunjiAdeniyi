@@ -1,9 +1,14 @@
-# Tunji Adeniyi & Associates — Homepage implementation v1.2
+# Tunji Adeniyi & Associates — Multi-page website foundation v1.3
 
-A static, GitHub Pages-compatible homepage built with HTML5, CSS3 and Vanilla JavaScript.
+A static, GitHub Pages-compatible multi-page website foundation built with HTML5, CSS3 and Vanilla JavaScript.
 
 ## Files
-- `index.html` — semantic homepage, metadata and content
+- `index.html` — homepage and entry point
+- `about/index.html` — firm overview, vision, mission, values and approach
+- `services/index.html` — directory of twelve formal business divisions
+- `our-people/index.html` — five key consultant introductions
+- `insights/index.html` — editorial landing page and six accepted categories
+- `contact/index.html` — corporate email contact page
 - `css/styles.css` — responsive design tokens and page styles
 - `js/main.js` — responsive navigation and copyright year
 - `assets/` — approved logo master and supplied favicon/app-icon derivatives
@@ -38,3 +43,12 @@ A static, GitHub Pages-compatible homepage built with HTML5, CSS3 and Vanilla Ja
 
 ## Deploy
 Publish the contents of this folder as the repository root (or copy the contents to the existing repository root). Configure GitHub Pages to deploy from the selected branch and root folder. The site uses relative asset paths and requires no build step.
+
+## v1.3 multi-page foundation
+- Added About, Services, Our People, Insight and Contact page foundations using a consistent shared header, footer, navigation and responsive visual system.
+- Added Insight to the primary navigation and linked the homepage navigation to the new page destinations.
+- Preserved the homepage's existing approach section as an in-page destination.
+- Kept the Insight landing page free of invented articles, authors, dates or editorial claims.
+- Kept full consultant biographies, additional service descriptions, contact details beyond the corporate email, imagery and operational integrations out of the build pending approval.
+- Added shared editorial page styles while retaining the responsive navigation behaviour.
+- All pages remain static HTML and require no build step or backend.
