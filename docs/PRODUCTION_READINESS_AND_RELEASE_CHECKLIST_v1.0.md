@@ -132,3 +132,27 @@ Record the following before approval:
 ---
 
 **Release rule:** This checklist is a control document, not a declaration that the website has passed testing. Only verified evidence and explicit approvals can change the release status from **Blocked** to **Approved**.
+
+
+## 10. Follow-up source inspection — 1 January 2027
+
+A fresh source inspection fetched all six HTML pages plus the shared stylesheet and JavaScript from the working branch. Each page passed these limited source checks: `lang="en-GB"`, unique canonical URL on the apex domain, page title, meta description, exactly one H1, skip link, main landmark and image elements with alt attributes.
+
+This does not constitute browser rendering, accessibility conformance or performance testing.
+
+### Findings
+
+1. **Homepage mission wording:** the homepage currently uses “ethically-oriented organizations”, while the latest Part A wording recorded for the project uses British English “ethically-oriented organisations”. Align the homepage and any duplicated mission copy with the controlling approved wording.
+2. **Service descriptions:** detailed descriptions are present on the homepage and Services page. Written owner approval and confirmation of current availability remain P0 release requirements.
+3. **Consultant summaries:** concise professional summaries are displayed on the homepage and Our People page. Written approval and verification of public titles and descriptions remain P0 requirements.
+4. **Social metadata:** the homepage Open Graph image has previously been identified as the logo rather than a dedicated 1200×630 social preview; complete page-specific sharing metadata remains outstanding.
+5. **SEO files:** sitemap.xml and robots.txt were not present in the earlier root-level review; add and validate them.
+6. **Fonts:** production WOFF2 files and licence confirmation for Noto Serif and Inter remain outstanding.
+
+### Browser testing limitation
+
+Live retrieval was attempted for the apex-domain homepage and all five interior routes. The available web retrieval environment returned an inaccessible-URL error for each. Previous browser automation attempts were blocked by administrator policy. This does not prove the website is unavailable; it means actual browser rendering could not be inspected in this session.
+
+The following therefore remain **untested**, not passed: visual layouts at 320, 375, 768, 1024, 1440 and wide desktop; menu interactions; keyboard-only use; screen-reader behaviour; measured WCAG 2.2 AA contrast; reduced motion in-browser; cross-browser rendering; deployed link/asset HTTP checks; console/network errors; Core Web Vitals; DNS/HTTPS/redirect behaviour.
+
+**Updated release decision: NOT READY FOR PRODUCTION.** Do not merge or deploy until content approvals, live browser QA, accessibility/performance checks and live-domain verification have evidence.
