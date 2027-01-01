@@ -1,0 +1,40 @@
+# Tunji Adeniyi & Associates — Homepage implementation v1.2
+
+A static, GitHub Pages-compatible homepage built with HTML5, CSS3 and Vanilla JavaScript.
+
+## Files
+- `index.html` — semantic homepage, metadata and content
+- `css/styles.css` — responsive design tokens and page styles
+- `js/main.js` — responsive navigation and copyright year
+- `assets/` — approved logo master and supplied favicon/app-icon derivatives
+
+## Brand integrity
+- Uses the approved logo asset from TAA Logo Final Master Package V1.5 without editing the artwork.
+- Uses the approved six-colour chromatic palette and six supporting neutrals.
+- Preserves Noto Serif + Inter with documented fallbacks; licensed font binaries were not supplied.
+- Uses the exact tagline: **Strategic Insight. Sustainable Value.**
+- Does not invent phone numbers, street addresses, office locations, client names, testimonials, case studies or performance statistics.
+- The three service headings are website navigation groupings, not a formal organisation chart.
+- Consultant summaries are concise homepage introductions, not substitutes for approved full biographies.
+
+## v1.2 refinements
+- Adjusted the corporate positioning sentence to communicate a Pan-African outlook without implying unverified current operations across multiple African countries.
+- Aligned responsive page gutters with the website specification: 48px desktop, 32px tablet and 20px mobile.
+
+## v1.1 refinements
+- Aligned standard and wide containers with the website brand specification.
+- Replaced the non-standard footer dark colour with approved Deep Navy Blue.
+- Improved tablet navigation breakpoint, keyboard Escape behaviour, resize handling and focus visibility on dark surfaces.
+- Added the verified corporate domain to the footer.
+- Kept the hero graphic abstract and CSS-based; no unverified imagery is presented as company evidence.
+
+## Production verification still required
+1. Add licensed/self-hosted Noto Serif and Inter WOFF2 files once distribution rights and correct font files are confirmed.
+2. Supply approved corporate and consultant photography with usage permission and captions.
+3. Verify final service descriptions and homepage consultant summaries with the organisation. The source profile supplied is titled “Profile of Key Consultants on the Assignment”; confirm that all five are approved for public display in this exact capacity before launch.
+4. Complete real-browser/device and assistive-technology testing, including WCAG 2.2 AA contrast, keyboard, mobile navigation and reduced-motion checks. Static source checks are not a substitute for this testing.
+5. Add approved legal/privacy pages before publishing links to them.
+6. Configure DNS and GitHub Pages deployment; this package is source code and is not itself a live deployment. Confirm the GitHub repository and deployment target before publishing.
+
+## Deploy
+Publish the contents of this folder as the repository root (or copy the contents to the existing repository root). Configure GitHub Pages to deploy from the selected branch and root folder. The site uses relative asset paths and requires no build step.
