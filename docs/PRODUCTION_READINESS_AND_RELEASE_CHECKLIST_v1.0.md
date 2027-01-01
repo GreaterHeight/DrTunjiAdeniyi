@@ -30,7 +30,7 @@ Do not merge the working branch into `main`, change the production publishing so
 | DOM-07 | Canonical metadata | Six page canonicals were previously source-checked against the apex domain | Recheck all canonical tags against final deployed URLs |
 | DOM-08 | Email DNS preservation | No DNS changes were made by this workflow | Confirm existing MX, SPF, DKIM and DMARC records remain intact |
 
-**Known repository state:** the working branch `CNAME` file contains exactly `tunjiadeniyi.africa`. The same value was fetched from `main` after the owner configured GitHub Pages. The two branches now have equivalent CNAME content but different commit histories.
+**Known repository state (checked 1 January 2027):** the working branch `CNAME` file contains exactly `tunjiadeniyi.africa` (blob SHA `74d08b1b1cac64912b734b441e3f9a31851f0300`). The same value was fetched from `main` (blob SHA `70fefe9381db974487d4daad7d95a3b5d5ab1389`). The one commit unique to `main` is `6f67d98f215f00a97240cdac108e6dbbf3bd51fe` (`Update CNAME`, 1 January 2027). The working branch therefore remains 36 commits ahead and 1 commit behind. Both branches have equivalent CNAME text; do not cherry-pick or merge blindly. Reconcile the branch using a reviewed merge/rebase operation after inspecting the complete one-commit change and confirming the resulting tree.
 
 ## 3. Branch integrity and pull-request preparation
 
