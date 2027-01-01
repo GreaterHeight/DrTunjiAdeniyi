@@ -1,4 +1,4 @@
-# Tunji Adeniyi & Associates — Multi-page website foundation v1.4
+# Tunji Adeniyi & Associates — Multi-page website foundation v1.8
 
 A static, GitHub Pages-compatible multi-page website foundation built with HTML5, CSS3 and Vanilla JavaScript.
 
@@ -81,4 +81,10 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Preserved all six accepted subject areas: Banking and Financial Services; Public Financial Management; Agribusiness and Agriculture; Economic Development; Management and Governance; Technology and Digital Transformation.
 - Clarified that the six areas organise future editorial contributions and do not represent a list of currently published articles.
 - Did not invent articles, authors, publication dates, article links or editorial claims.
+- Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
+
+
+## v1.8 page-specific Contact composition
+- Rebuilt the Contact page as a focused corporate enquiry experience with a distinct editorial masthead, a clearly identified primary contact channel, an email contact panel and a restrained closing brand statement.
+- Kept the confirmed corporate email address as the only published contact channel. The email CTA opens the visitor's default email application; no form, backend, phone number, WhatsApp link, street address or unverified social account was introduced.
 - Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
