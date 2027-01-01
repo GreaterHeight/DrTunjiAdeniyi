@@ -59,3 +59,11 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Preserved the supplied vision, mission, values and business-approach descriptions without adding unsupported corporate claims.
 - Added responsive layouts and reduced-motion handling for the About page.
 - Browser visual QA remains outstanding; this commit is source-verified, not a claim of rendered cross-browser approval.
+
+
+## v1.5 page-specific services composition
+- Rebuilt the Services page as a dedicated directory for the twelve formal areas of business, arranged under the three previously established website navigation groupings.
+- Added a distinctive services masthead, numbered service tiles, group counts and a direct corporate email enquiry section.
+- Kept the service list names-only; did not invent descriptions, delivery claims, client sectors served or additional current offerings.
+- Reiterated that the three groupings are website navigation categories, not a formal organisation chart, and retained the pending confirmation note for further service scope.
+- Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding.
