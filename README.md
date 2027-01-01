@@ -5,7 +5,7 @@ A static, GitHub Pages-compatible multi-page website foundation built with HTML5
 ## Files
 - `index.html` — homepage and entry point
 - `about/index.html` — firm overview, vision, mission, values and approach
-- `services/index.html` — directory of twelve formal business divisions
+- `services/index.html` — directory of twelve formal service areas
 - `our-people/index.html` — five key consultant introductions
 - `insights/index.html` — editorial landing page and six accepted categories
 - `contact/index.html` — corporate email contact page
@@ -94,3 +94,11 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Refined the homepage hero into a distinctive editorial masthead with a more deliberate corporate tagline treatment, restrained geometric orbit motif and clearer navigation into the About page and service directory.
 - Preserved the existing positioning, service, approach, consultant and mission content; no new operational claims, metrics, client evidence or contact channels were added.
 - Added responsive and reduced-motion rules. Browser visual QA remains outstanding; the changes are source-verified only.
+
+
+## v1.10 homepage refinement specification and implementation
+- Added `docs/HOMEPAGE_DESIGN_REFINEMENT_SPECIFICATION_v1.0.md` as the section-by-section design and acceptance baseline.
+- Corrected the homepage mission statement to the latest approved British-English wording.
+- Added a dedicated footer-logo class and containment rules to protect the approved master artwork's proportions.
+- Improved service-card and consultant-card typography and spacing for stronger desktop readability.
+- These are source-level refinements. Browser visual QA, accessibility validation and production approval remain outstanding.
