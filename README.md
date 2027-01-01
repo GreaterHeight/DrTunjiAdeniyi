@@ -1,4 +1,4 @@
-# Tunji Adeniyi & Associates — Multi-page website foundation v1.3
+# Tunji Adeniyi & Associates — Multi-page website foundation v1.4
 
 A static, GitHub Pages-compatible multi-page website foundation built with HTML5, CSS3 and Vanilla JavaScript.
 
@@ -52,3 +52,10 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Kept full consultant biographies, additional service descriptions, contact details beyond the corporate email, imagery and operational integrations out of the build pending approval.
 - Added shared editorial page styles while retaining the responsive navigation behaviour.
 - All pages remain static HTML and require no build step or backend.
+
+
+## v1.4 page-specific composition
+- Rebuilt the About page as a distinct editorial experience: dark brand masthead, identity narrative, paired vision and mission panels, structured values grid, six-principle approach section and closing call to action.
+- Preserved the supplied vision, mission, values and business-approach descriptions without adding unsupported corporate claims.
+- Added responsive layouts and reduced-motion handling for the About page.
+- Browser visual QA remains outstanding; this commit is source-verified, not a claim of rendered cross-browser approval.
