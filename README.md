@@ -1,4 +1,4 @@
-# Tunji Adeniyi & Associates — Multi-page website foundation v1.8
+# Tunji Adeniyi & Associates — Multi-page website foundation v1.9
 
 A static, GitHub Pages-compatible multi-page website foundation built with HTML5, CSS3 and Vanilla JavaScript.
 
@@ -88,3 +88,9 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Rebuilt the Contact page as a focused corporate enquiry experience with a distinct editorial masthead, a clearly identified primary contact channel, an email contact panel and a restrained closing brand statement.
 - Kept the confirmed corporate email address as the only published contact channel. The email CTA opens the visitor's default email application; no form, backend, phone number, WhatsApp link, street address or unverified social account was introduced.
 - Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
+
+
+## v1.9 homepage signature composition
+- Refined the homepage hero into a distinctive editorial masthead with a more deliberate corporate tagline treatment, restrained geometric orbit motif and clearer navigation into the About page and service directory.
+- Preserved the existing positioning, service, approach, consultant and mission content; no new operational claims, metrics, client evidence or contact channels were added.
+- Added responsive and reduced-motion rules. Browser visual QA remains outstanding; the changes are source-verified only.
