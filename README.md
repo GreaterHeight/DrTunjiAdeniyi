@@ -67,3 +67,10 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Kept the service list names-only; did not invent descriptions, delivery claims, client sectors served or additional current offerings.
 - Reiterated that the three groupings are website navigation categories, not a formal organisation chart, and retained the pending confirmation note for further service scope.
 - Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding.
+
+
+## v1.6 page-specific Our People composition
+- Rebuilt the Our People page as a distinct consultant directory with a dark editorial masthead, team overview, five numbered profile panels and a closing contact section.
+- Preserved the five consultant names, the Coordinating Consultant designation and the concise experience summaries already used on the page.
+- Did not add unapproved biographies, credentials, photographs, current external titles or career claims. A visible note explains that detailed public profiles require approval.
+- Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
