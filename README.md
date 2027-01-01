@@ -74,3 +74,11 @@ Publish the contents of this folder as the repository root (or copy the contents
 - Preserved the five consultant names, the Coordinating Consultant designation and the concise experience summaries already used on the page.
 - Did not add unapproved biographies, credentials, photographs, current external titles or career claims. A visible note explains that detailed public profiles require approval.
 - Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
+
+
+## v1.7 page-specific Insight composition
+- Rebuilt the Insight page as a multi-subject editorial landing page with a dedicated masthead, editorial introduction, six differentiated subject-area panels and a contact closing section.
+- Preserved all six accepted subject areas: Banking and Financial Services; Public Financial Management; Agribusiness and Agriculture; Economic Development; Management and Governance; Technology and Digital Transformation.
+- Clarified that the six areas organise future editorial contributions and do not represent a list of currently published articles.
+- Did not invent articles, authors, publication dates, article links or editorial claims.
+- Added responsive layouts and reduced-motion handling. Browser visual QA remains outstanding; the changes are source-verified only.
