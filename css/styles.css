@@ -1077,3 +1077,9 @@ h1,h2,h3,h4,p { margin-top: 0; }
   background: transparent;
   border: 0;
 }
+
+/* Public office address — shared footer and contact-page treatment. */
+.footer-address{display:block;max-width:245px;margin:16px 0 0;color:#B8D7EC;font-size:12px;font-style:normal;line-height:1.7}
+.contact-location{margin-top:34px;padding:24px 28px;border-left:2px solid var(--brand-burgundy,#67010F);background:#F4F7FA}
+.contact-location .eyebrow{margin-bottom:10px}
+.contact-location address{color:var(--navy,#002C47);font-style:normal;line-height:1.75}
