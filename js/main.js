@@ -34,3 +34,13 @@
     if (!window.matchMedia('(max-width: 899px)').matches) closeMenu();
   }, { passive: true });
 })();
+
+/* Floating WhatsApp contact and accessible back-to-top control. */
+(() => {
+  const backTop = document.getElementById('back-top');
+  if (!backTop) return;
+  const updateBackTop = () => backTop.classList.toggle('visible', window.scrollY > 420);
+  backTop.addEventListener('click', () => window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+  window.addEventListener('scroll', updateBackTop, {passive:true});
+  updateBackTop();
+})();
