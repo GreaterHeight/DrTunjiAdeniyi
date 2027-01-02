@@ -44,3 +44,31 @@
   window.addEventListener('scroll', updateBackTop, {passive:true});
   updateBackTop();
 })();
+
+/* Insights category filtering. Cards remain available without JavaScript. */
+(() => {
+  const filters = document.querySelectorAll('.insight-filter[data-filter]');
+  const cards = document.querySelectorAll('.insight-article-card[data-category]');
+  const empty = document.querySelector('.insight-filter-empty');
+  if (!filters.length || !cards.length) return;
+  filters.forEach((button) => button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+    let visible = 0;
+    filters.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    cards.forEach((card) => {
+      const show = selected === 'all' || card.dataset.category === selected;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    if (empty) empty.hidden = visible !== 0;
+  }));
+  document.querySelectorAll('[data-filter-link]').forEach((link) => link.addEventListener('click', () => {
+    const selected = link.dataset.filterLink;
+    const button = document.querySelector('.insight-filter[data-filter="' + selected + '"]');
+    if (button) button.click();
+  }));
+})();
