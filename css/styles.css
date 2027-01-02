@@ -1061,3 +1061,19 @@ h1,h2,h3,h4,p { margin-top: 0; }
   background: transparent;
   border: 0;
 }
+
+
+/* Global footer logo fix — shared by every page, preserving transparent artwork and native proportions. */
+.site-footer .footer-brand-block > img {
+  display: block;
+  width: min(100%, 174px);
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1661 / 947;
+  object-fit: contain;
+  object-position: left center;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+}
